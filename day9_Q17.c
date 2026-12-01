@@ -5,7 +5,8 @@
 int main() {
     double a, b, c;
     double discriminant, root1, root2;
-
+    
+    printf("Enter coefficients a,b,c: ");
     scanf("%lf %lf %lf", &a, &b, &c);
 
     discriminant = b * b - 4 * a * c;
