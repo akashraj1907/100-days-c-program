@@ -3,7 +3,8 @@
 
 int main() {
     float percentage;
-
+    
+    printf("Enter percentage (0-100): ");
     scanf("%f", &percentage);
 
     if (percentage >= 90 && percentage <= 100) {
