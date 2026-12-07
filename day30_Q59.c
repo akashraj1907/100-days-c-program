@@ -3,7 +3,8 @@
 
 int main() {
     int n;
-
+    
+    printf("Enter the size of the array: ");
     if (scanf("%d", &n) != 1) {
         return 0;
     }
