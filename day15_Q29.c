@@ -4,7 +4,8 @@
 int main() {
     int n;
     long long factorial = 1;
-
+    
+    printf("Enter a non negative integer: ");
     if (scanf("%d", &n) != 1) {
         return 0;
     }
