@@ -4,7 +4,8 @@
 int main() {
     long long num, product = 1;
     int digit, found = 0;
-
+    
+    printf("Enter a number: ");
     scanf("%lld", &num);
     if (num < 0) num = -num;
 
