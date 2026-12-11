@@ -3,7 +3,7 @@
 
 int main() {
     int month;
-
+    printf("Enter month number (1-12): ");
     scanf("%d", &month);
 
     switch (month) {
