@@ -4,7 +4,8 @@
 
 int main() {
     int num, originalNum, remainder, result = 0, n = 0;
-
+    
+    printf("Enter an integer: ");
     scanf("%d", &num);
 
     originalNum = num;
