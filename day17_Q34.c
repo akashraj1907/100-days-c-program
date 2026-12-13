@@ -5,7 +5,8 @@
 int main() {
     int num;
     bool isPrime = true;
-
+    
+    printf("Enter an integer: ");
     if (scanf("%d", &num) != 1) {
         return 1;
     }
