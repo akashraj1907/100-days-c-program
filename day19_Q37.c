@@ -8,6 +8,7 @@ int gcd(int a, int b) {
 
 int main() {
     int a, b;
+    printf("Enter two integers: ");
     if (scanf("%d %d", &a, &b) == 2) {
         printf("%d\n", (a * b) / gcd(a, b));
     }
